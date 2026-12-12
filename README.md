@@ -1,6 +1,6 @@
 # Applied AI Solutions for Business and Technology <br>
 
-**Your Name: ** Sravanth Kumar Reddy Pullamgari <br>
+** Sravanth Kumar Reddy Pullamgari ** <br>
 
 ## Reflection <br>
 
